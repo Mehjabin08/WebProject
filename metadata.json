@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Expander",
+  "description": "An AI-powered application that expands images to a 16:9 aspect ratio using Google's Gemini 2.5 Flash Image model, seamlessly extending backgrounds.",
+  "requestFramePermissions": []
+}
